@@ -1,0 +1,25 @@
+# Direct dependencies of the notebooks (versions used for the paper).
+# Exact macOS (Apple silicon) lock file: environment-lock-osx-arm64.yml
+name: ltn120-network
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.4
+  - pandas=3.0
+  - scipy=1.17
+  - geopandas=1.1
+  - pyogrio=0.12
+  - pyproj=3.7
+  - pyarrow=23.0
+  - pyrosm=0.7
+  - statsmodels=0.14
+  - scikit-learn=1.9
+  - matplotlib=3.10
+  - contextily=1.7
+  - psycopg2=2.9
+  - ipykernel
+  - pip
+  - pip:
+      - shapely==2.2.0
+      - matplotlib-scalebar==0.9.0

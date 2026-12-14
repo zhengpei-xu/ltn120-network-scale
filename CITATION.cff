@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release below and the accompanying article."
+title: "Operationalising England's inclusive cycling design standards at network scale: code and open data"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Zhengpei
+    affiliation: "Centre for Advanced Spatial Analysis, University College London"
+  - family-names: Smith
+    given-names: Duncan A.
+    affiliation: "Centre for Advanced Spatial Analysis, University College London"
+repository-code: "https://github.com/zhengpei-xu/ltn120-network-scale"
+license: MIT
+version: 1.0.0
+keywords:
+  - cycling for all
+  - inclusive cycling
+  - LTN 1/20
+  - network connectivity
+  - Ordnance Survey National Geographic Database
+  - West Midlands

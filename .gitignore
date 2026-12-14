@@ -1,0 +1,27 @@
+# System and notebook clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# Raw inputs are licensed or large: never commit them (see Data/Raw/README.md)
+Data/Raw/*
+!Data/Raw/README.md
+
+# The notebooks also write OS-derived outputs to Data/Cleaned; only the released files are tracked
+Data/Cleaned/*
+!Data/Cleaned/commute_od_2021_wm_5mi.csv
+!Data/Cleaned/cycling_network_processed.parquet
+!Data/Cleaned/link_suitability_cause_km.csv
+!Data/Cleaned/msoa21_wm_pop_centroids.gpkg
+!Data/Cleaned/od_commute_summary.csv
+!Data/Cleaned/od_integrated_long.csv
+!Data/Cleaned/od_integrated_table.csv
+!Data/Cleaned/od_school_summary.csv
+!Data/Cleaned/od_station_summary.csv
+!Data/Cleaned/reach_5mi_confined_cause.csv
+!Data/Cleaned/reach_5mi_integrated_table.csv
+!Data/Cleaned/reach_5mi_linkonly_summary.csv
+!Data/Cleaned/reach_5mi_loss_attribution.csv
+!Data/Cleaned/reach_5mi_summary.csv
+!Data/Cleaned/traffic_signals.gpkg
+!Data/Cleaned/wm_minor_road_predicted_aadt.gpkg
